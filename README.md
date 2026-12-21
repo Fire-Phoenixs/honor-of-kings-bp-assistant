@@ -5,7 +5,7 @@
 [![Node](https://img.shields.io/badge/Node-%E2%89%A522-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![deps](https://img.shields.io/badge/npm%20dependencies-0-brightgreen)](#快速开始)
 [![tests](https://img.shields.io/badge/tests-45%20%2B%2055%20%2B%2079-brightgreen)](#测试)
-[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![data](https://img.shields.io/badge/data-2026--10--23-informational)](data/snapshot)
 
 > **本地运行、零依赖、纯鼠标操作的五排排位 BP 助手。**
@@ -161,7 +161,7 @@ node server.mjs --port 3721 --open             # 或双击 start.cmd / npm start
 | 英雄表 / 头像 | 官方 `herolist.json`（`data/source/`）+ 天元 CDN 头像（已离线） | 133 英雄，单一数据源 |
 
 - **不接王者营地**：其接口需要登录态，本项目不做任何绕过。
-- **版权**：英雄数据、头像与赛事数据版权归腾讯 / 天元之弈 / KPL 赛事方所有，本项目只做个人学习与自用，**请勿分发数据集**；代码本身以 MIT 发布（见 [LICENSE](LICENSE)）。
+- **版权**：英雄数据、头像与赛事数据版权归腾讯 / 天元之弈 / KPL 赛事方所有，本项目只做个人学习与自用，**请勿分发数据集**；代码本身以 MITNC-1.0（MIT + NO CLAUDE）发布（见 [LICENSE](LICENSE)）。
 - **不做胜率预测**：没有可靠的对局样本，任何百分比都是编的。
 
 ## 目录结构
@@ -247,6 +247,6 @@ node tools/fetch-icons.mjs      # 4. 新英雄/换皮时补头像
 
 ## 许可与致谢
 
-- 代码：[MIT](LICENSE)。
+- 代码：[MITNC-1.0](LICENSE)。
 - 数据：天元之弈、腾讯《王者荣耀》官方、KPL 赛事数据，版权归各所有者；本项目仅个人自用，请勿分发数据集。
 - 组合与克制调研：见 [`docs/强势组合与克制关系-调研.md`](docs/强势组合与克制关系-调研.md)；相关 AI BP 研究（JueWuDraft / 绝悟 AI 教练等）见 [`docs/调研-AI-BP相关作品清单.md`](docs/调研-AI-BP相关作品清单.md)。

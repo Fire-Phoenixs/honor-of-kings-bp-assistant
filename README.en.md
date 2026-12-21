@@ -5,7 +5,7 @@
 [![Node](https://img.shields.io/badge/Node-%E2%89%A522-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![deps](https://img.shields.io/badge/npm%20dependencies-0-brightgreen)](#quick-start)
 [![tests](https://img.shields.io/badge/tests-45%20%2B%2055%20%2B%2079-brightgreen)](#tests)
-[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![data](https://img.shields.io/badge/data-2026--10--23-informational)](data/snapshot)
 
 > **A BP assistant for five-stack ranked play: local, zero-dependency, driven entirely by the mouse.**
@@ -161,7 +161,7 @@ The full field contract is in [`docs/engine-contract-v2.md`](docs/engine-contrac
 | Hero table / icons | Official `herolist.json` (`data/source/`) + TianYuan CDN icons (cached offline) | 133 heroes, a single data source |
 
 - **No King's Camp (`王者营地`) integration**: its API requires a logged-in session, and this project does not attempt any bypass.
-- **Copyright**: hero data, icons and esports data are copyright Tencent / TianYuan / the KPL organizers; this project is for personal study and personal use only, so **please do not redistribute the datasets**; the code itself is released under MIT (see [LICENSE](LICENSE)).
+- **Copyright**: hero data, icons and esports data are copyright Tencent / TianYuan / the KPL organizers; this project is for personal study and personal use only, so **please do not redistribute the datasets**; the code itself is released under MITNC-1.0 (MIT + NO CLAUDE) (see [LICENSE](LICENSE)).
 - **No win-rate prediction**: there is no reliable match sample, so any percentage would be made up.
 
 ## Repository Layout
@@ -247,6 +247,6 @@ Hard constraints when changing things (read [`docs/engine-contract-v2.md`](docs/
 
 ## License & Credits
 
-- Code: [MIT](LICENSE).
+- Code: [MITNC-1.0](LICENSE).
 - Data: TianYuan, Tencent's official *Honor of Kings* materials and KPL esports data remain the property of their respective owners; this project is for personal use only, so please do not redistribute the datasets.
 - Combo and counter research: see [combo & counter research notes](docs/强势组合与克制关系-调研.md); related AI BP work (JueWuDraft / the JueWu AI coach and others) is listed in [AI BP related-work inventory](docs/调研-AI-BP相关作品清单.md).
